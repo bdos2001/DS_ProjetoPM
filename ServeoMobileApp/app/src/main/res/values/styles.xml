@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PinButton">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#0F62FE</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="PinButtonSecondary" parent="PinButton">
+        <item name="backgroundTint">#E0E0E0</item>
+        <item name="android:textColor">#161616</item>
+    </style>
+
+    <style name="PinButtonSmall">
+        <item name="android:layout_width">70dp</item>
+        <item name="android:layout_height">70dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#0F62FE</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <style name="PinButtonSmallSecondary" parent="PinButtonSmall">
+        <item name="backgroundTint">#E0E0E0</item>
+        <item name="android:textColor">#161616</item>
+    </style>
+</resources>
+

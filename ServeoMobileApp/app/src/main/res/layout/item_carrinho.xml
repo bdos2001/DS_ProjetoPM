@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvCarrinhoNomeProduto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nome do Produto"
+                    android:textSize="16sp"
+                    android:textColor="#161616"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvCarrinhoPreco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="€0.00"
+                    android:textSize="14sp"
+                    android:textColor="#0F62FE"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnCarrinhoObservacoes"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="📝"
+                    android:textSize="16sp"
+                    android:backgroundTint="#E0E0E0"
+                    android:textColor="#161616"
+                    app:cornerRadius="8dp"
+                    android:padding="0dp"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btnCarrinhoMenos"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="-"
+                    android:textSize="18sp"
+                    android:backgroundTint="#E0E0E0"
+                    android:textColor="#161616"
+                    app:cornerRadius="8dp"
+                    android:padding="0dp"/>
+
+                <TextView
+                    android:id="@+id/tvCarrinhoQuantidade"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="x1"
+                    android:textSize="16sp"
+                    android:textColor="#161616"
+                    android:textStyle="bold"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:minWidth="40dp"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/btnCarrinhoMais"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="+"
+                    android:textSize="18sp"
+                    android:backgroundTint="#0F62FE"
+                    android:textColor="#FFFFFF"
+                    app:cornerRadius="8dp"
+                    android:padding="0dp"/>
+
+                <Button
+                    android:id="@+id/btnCarrinhoRemover"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:text="🗑"
+                    android:textSize="16sp"
+                    android:backgroundTint="#DA1E28"
+                    android:textColor="#FFFFFF"
+                    app:cornerRadius="8dp"
+                    android:padding="0dp"
+                    android:layout_marginStart="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Área de observações (só aparece se houver observações) -->
+        <TextView
+            android:id="@+id/tvCarrinhoObservacoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📝 Sem açúcar"
+            android:textSize="13sp"
+            android:textColor="#525252"
+            android:textStyle="italic"
+            android:layout_marginTop="8dp"
+            android:padding="8dp"
+            android:background="#F4F4F4"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tvVerifyPinTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Insira o PIN"
+        android:textSize="20sp"
+        android:textColor="#161616"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvVerifyPinDisplay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="○○○○"
+        android:textSize="36sp"
+        android:textColor="#0F62FE"
+        android:letterSpacing="0.2"
+        android:layout_marginBottom="24dp"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify1"
+            style="@style/PinButtonSmall"
+            android:text="1"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify2"
+            style="@style/PinButtonSmall"
+            android:text="2"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify3"
+            style="@style/PinButtonSmall"
+            android:text="3"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify4"
+            style="@style/PinButtonSmall"
+            android:text="4"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify5"
+            style="@style/PinButtonSmall"
+            android:text="5"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify6"
+            style="@style/PinButtonSmall"
+            android:text="6"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify7"
+            style="@style/PinButtonSmall"
+            android:text="7"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify8"
+            style="@style/PinButtonSmall"
+            android:text="8"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify9"
+            style="@style/PinButtonSmall"
+            android:text="9"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerifyClear"
+            style="@style/PinButtonSmallSecondary"
+            android:text="C"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerify0"
+            style="@style/PinButtonSmall"
+            android:text="0"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerifyDelete"
+            style="@style/PinButtonSmallSecondary"
+            android:text="⌫"/>
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnCancelVerify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancelar"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#E0E0E0"
+        android:textColor="#161616"/>
+
+</LinearLayout>
+
